@@ -1,0 +1,14 @@
+{
+  "versionCode": 18,
+  "versionName": "0.18",
+  "title": "Nexora নতুন আপডেট",
+  "size": "3 MB",
+  "changes": [
+    "🔐  সাইট পারমিশন ম্যানেজার",
+    "❌  লোডিং বন্ধ করার বাটন",
+    "📥  ডাউনলোডের আগে কনফার্মেশন",
+    "✏️  ফাইল rename ও delete",
+    "⚡  ডাউনলোড ও ফাইল ওপেনের বাগ ফিক্স"
+  ],
+  "apkUrl": "https://github.com/EX-OFFICIAL/browser/releases/latest/download/app-debug.apk"
+}

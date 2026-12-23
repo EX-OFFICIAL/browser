@@ -1,14 +1,18 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
-  "title": "Nexora নতুন আপডেট",
-  "size": "3 MB",
+  "versionCode": 25,
+  "versionName": "0.25",
+  "title": "Nexora বড় আপডেট",
   "changes": [
-    "🔐  সাইট পারমিশন ম্যানেজার",
-    "❌  লোডিং বন্ধ করার বাটন",
-    "📥  ডাউনলোডের আগে কনফার্মেশন",
-    "✏️  ফাইল rename ও delete",
-    "⚡  ডাউনলোড ও ফাইল ওপেনের বাগ ফিক্স"
+    "🔒  বাধ্যতামূলক আপডেট popup (v0.18)",
+    "📊  লাইভ স্পিড মিটার, গ্রাফ, recent downloads ও ক্যাটাগরি (v0.19)",
+    "🛡️  ডাউনলোড রিডাইরেক্ট ও resume-এর নিরাপত্তা ফিক্স (v0.19)",
+    "👻  Incognito-র আলাদা Private folder ও Export (v0.20)",
+    "⚡  কম RAM ব্যবহার, renderer ক্র্যাশ ফিক্স (v0.21)",
+    "✅  আপডেট APK যাচাই করে ইনস্টল (v0.22)",
+    "🔧  Incognito cleanup, resume যাচাই ও background ডাউনলোড ফিক্স (v0.23)",
+    "🗂️  নতুন ট্যাব ব্যবস্থা, আরও হালকা (v0.24)",
+    "🚀  স্পিড মিটার আরও নির্ভুল (v0.25)"
   ],
-  "apkUrl": "https://github.com/EX-OFFICIAL/browser/releases/latest/download/app-debug.apk"
+  "apkUrl": "https://github.com/EX-OFFICIAL/browser/releases/latest/download/app-debug.apk",
+  "sha256": "8ce7ce593f5e0050708a64f84e927dc6a7870970ade48b361974e5d9d16fb3af"
 }
